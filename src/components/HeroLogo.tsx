@@ -7,7 +7,7 @@ const HeroLogo = () => {
           POPEYE
         </h1>
         <h2 className="font-display text-4xl md:text-6xl lg:text-7xl text-foreground text-shadow-strong tracking-wider -mt-2">
-          SOLANA
+          on SOLANA
         </h2>
         
         {/* Tagline */}

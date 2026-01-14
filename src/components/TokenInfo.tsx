@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Check, Copy } from 'lucide-react';
 
-const contractAddress = '4JyEDuBwhuREs7gUgCw4sm8ZuZaAhEQszCimE7wqpump';
+const contractAddress = 'WAIT AFTER LAUNCH';
 
 const TokenInfo = () => {
   const [copied, setCopied] = useState(false);
@@ -19,7 +19,7 @@ const TokenInfo = () => {
           {/* Token Name */}
           <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-1 sm:gap-0 border-b border-border/30 pb-3">
             <span className="font-heading text-muted-foreground text-sm sm:text-base">Token Name:</span>
-            <span className="font-display text-gold text-lg sm:text-xl">POPEYE SOLANA</span>
+            <span className="font-display text-gold text-lg sm:text-xl">POPEYE</span>
           </div>
           
           {/* Symbol */}
