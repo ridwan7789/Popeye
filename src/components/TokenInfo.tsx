@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Check, Copy } from 'lucide-react';
 
-const contractAddress = 'WAIT AFTER LAUNCH';
+const contractAddress = 'SOON';
 
 const TokenInfo = () => {
   const [copied, setCopied] = useState(false);

@@ -1,8 +1,8 @@
+@import url('https://fonts.googleapis.com/css2?family=Bangers&family=Russo+One&display=swap');
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
-
-@import url('https://fonts.googleapis.com/css2?family=Bangers&family=Russo+One&display=swap');
 
 @layer base {
   :root {
@@ -151,7 +151,7 @@
     font-size: 1.25rem;
     letter-spacing: 0.1em;
     border: 4px solid hsl(35 100% 40%);
-    box-shadow: 
+    box-shadow:
       inset 0 2px 0 hsla(0 0% 100% / 0.3),
       0 4px 15px hsla(45 100% 50% / 0.4),
       0 2px 0 hsl(35 100% 35%);
@@ -160,7 +160,7 @@
 
   .btn-gold:hover {
     transform: translateY(-2px);
-    box-shadow: 
+    box-shadow:
       inset 0 2px 0 hsla(0 0% 100% / 0.3),
       0 6px 25px hsla(45 100% 50% / 0.6),
       0 4px 0 hsl(35 100% 35%);
@@ -168,7 +168,7 @@
 
   .btn-gold:active {
     transform: translateY(1px);
-    box-shadow: 
+    box-shadow:
       inset 0 2px 0 hsla(0 0% 0% / 0.1),
       0 2px 10px hsla(45 100% 50% / 0.4),
       0 1px 0 hsl(35 100% 35%);
@@ -230,11 +230,11 @@
 
   /* Page Load Animation */
   @keyframes page-fade-in {
-    0% { 
-      opacity: 0; 
+    0% {
+      opacity: 0;
     }
-    100% { 
-      opacity: 1; 
+    100% {
+      opacity: 1;
     }
   }
 
@@ -244,45 +244,45 @@
 
   /* Scroll Reveal Animation */
   @keyframes scroll-reveal {
-    0% { 
-      opacity: 0; 
+    0% {
+      opacity: 0;
       transform: translateY(50px);
     }
-    100% { 
-      opacity: 1; 
+    100% {
+      opacity: 1;
       transform: translateY(0);
     }
   }
 
   @keyframes scroll-reveal-left {
-    0% { 
-      opacity: 0; 
+    0% {
+      opacity: 0;
       transform: translateX(-50px);
     }
-    100% { 
-      opacity: 1; 
+    100% {
+      opacity: 1;
       transform: translateX(0);
     }
   }
 
   @keyframes scroll-reveal-right {
-    0% { 
-      opacity: 0; 
+    0% {
+      opacity: 0;
       transform: translateX(50px);
     }
-    100% { 
-      opacity: 1; 
+    100% {
+      opacity: 1;
       transform: translateX(0);
     }
   }
 
   @keyframes scroll-reveal-scale {
-    0% { 
-      opacity: 0; 
+    0% {
+      opacity: 0;
       transform: scale(0.8);
     }
-    100% { 
-      opacity: 1; 
+    100% {
+      opacity: 1;
       transform: scale(1);
     }
   }
@@ -340,13 +340,13 @@
 
   /* Text Shadow */
   .text-shadow-strong {
-    text-shadow: 
+    text-shadow:
       3px 3px 0 hsl(220 80% 15%),
       6px 6px 10px hsla(0 0% 0% / 0.3);
   }
 
   .text-shadow-gold {
-    text-shadow: 
+    text-shadow:
       2px 2px 0 hsl(35 100% 40%),
       4px 4px 8px hsla(0 0% 0% / 0.4);
   }
@@ -355,7 +355,7 @@
   .collectible-frame {
     background: linear-gradient(145deg, hsl(220 70% 25%) 0%, hsl(220 80% 15%) 100%);
     border: 4px solid hsl(45 100% 50%);
-    box-shadow: 
+    box-shadow:
       inset 0 0 30px hsla(45 100% 50% / 0.1),
       0 20px 50px -15px hsla(0 0% 0% / 0.6),
       0 0 0 8px hsl(220 70% 20%),
