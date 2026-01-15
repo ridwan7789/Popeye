@@ -1,7 +1,9 @@
 import { useState } from 'react';
-import { Check, Copy } from 'lucide-react';
+import { Check, Copy, ExternalLink } from 'lucide-react';
 
-const contractAddress = 'SOON';
+const contractAddress = '6Ue5YBREaoKFtkp6R3q86dtFAzVNUcMLrDeUuDZXpump';
+const chartUrl = 'https://www.dextools.io/app/solana/pair-explorer/6Ue5YBREaoKFtkp6R3q86dtFAzVNUcMLrDeUuDZXpump';
+const buyUrl = 'https://pump.fun/coin/6Ue5YBREaoKFtkp6R3q86dtFAzVNUcMLrDeUuDZXpump';
 
 const TokenInfo = () => {
   const [copied, setCopied] = useState(false);
@@ -21,13 +23,13 @@ const TokenInfo = () => {
             <span className="font-heading text-muted-foreground text-sm sm:text-base">Token Name:</span>
             <span className="font-display text-gold text-lg sm:text-xl">POPEYE</span>
           </div>
-          
+
           {/* Symbol */}
           <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-1 sm:gap-0 border-b border-border/30 pb-3">
             <span className="font-heading text-muted-foreground text-sm sm:text-base">Symbol:</span>
             <span className="font-display text-secondary text-lg sm:text-xl">$POPEYE</span>
           </div>
-          
+
           {/* Contract Address */}
           <div className="space-y-2 sm:space-y-3">
             <div className="flex justify-between items-start">
@@ -38,7 +40,7 @@ const TokenInfo = () => {
                 {contractAddress}
               </code>
             </div>
-            
+
             <button
               onClick={handleCopy}
               className="btn-gold w-full py-2.5 sm:py-3 px-4 sm:px-6 rounded-xl flex items-center justify-center gap-2 sm:gap-3 text-sm sm:text-lg"
@@ -55,6 +57,29 @@ const TokenInfo = () => {
                 </>
               )}
             </button>
+          </div>
+
+          {/* Chart and Buy Buttons */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mt-4">
+            <a
+              href={chartUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-gold w-full py-2.5 sm:py-3 px-4 sm:px-6 rounded-xl flex items-center justify-center gap-2 sm:gap-3 text-sm sm:text-lg"
+            >
+              <ExternalLink className="w-4 h-4 sm:w-5 sm:h-5" />
+              <span>CHART</span>
+            </a>
+
+            <a
+              href={buyUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-gold w-full py-2.5 sm:py-3 px-4 sm:px-6 rounded-xl flex items-center justify-center gap-2 sm:gap-3 text-sm sm:text-lg"
+            >
+              <ExternalLink className="w-4 h-4 sm:w-5 sm:h-5" />
+              <span>BUY</span>
+            </a>
           </div>
         </div>
       </div>
